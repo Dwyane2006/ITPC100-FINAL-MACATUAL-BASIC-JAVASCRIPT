@@ -1,6 +1,6 @@
 function postAnnouncement(){
 
-    let input = document.getElementById("announcementInput").value;
+    let input = document.getElementById("messageInput").value;
     let output = document.getElementById("outputBox");
 
     if(input.trim() === ""){
